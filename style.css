@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  background: #0d0c0f;
+  color: #c9c3b6;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+img, canvas { image-rendering: pixelated; }
+button {
+  background: #2a2326;
+  color: #c9c3b6;
+  border: 2px solid #5a4a4a;
+  padding: 10px 24px;
+  cursor: pointer;
+}
+button:active { transform: translateY(1px); }
